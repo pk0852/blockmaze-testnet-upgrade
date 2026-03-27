@@ -59,7 +59,7 @@ if [ "$OS" = "Ubuntu" ] && { [ "$VERSION" = "20.04" ] || [ "$VERSION" = "22.04" 
     print_status "Downloading blockmazed binary for Ubuntu $VERSION..."
     
     # Download the binary
-    DOWNLOAD_URL="https://github.com/pk0852/blockmaze-testnet-upgrade/releases/download/blockmazed"
+    DOWNLOAD_URL="https://github.com/pk0852/blockmaze-testnet-upgrade/releases/download/blockmazed/blockmazed"
     print_status "Download URL: $DOWNLOAD_URL"
     
     # Remove existing binary if present
